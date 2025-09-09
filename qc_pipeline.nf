@@ -3,6 +3,7 @@
 // Enable DSL2
 nextflow.enable.dsl = 2
 
+
 // Parameters
 params.input = "samplesheet.csv"
 params.outdir = "/data/users/$USER/nextflow-training/results"
